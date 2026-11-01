@@ -62,7 +62,7 @@
     {
      "question": "Bir dosyanın grubuna doğrudan okuma ve çalıştırma yetkisi vermek için hangi komut girilebilir?",
      "options": ["chmod +rx dosya", "chmod g+rx dosya", "chmod =rx dosya", "chmod g=rx dosya"],
-     "answer": "chmod g+rx dosya"
+     "answer": "chmod g=rx dosya"
     },
     {
      "question": "Dosya yetkilerinden 'diğerleri' için tüm yetkili silmek üzere hangi komut kullanılabilir?",
